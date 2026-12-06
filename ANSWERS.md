@@ -4,7 +4,7 @@
 
 ## 1. GitHub repository link
 
-https://github.com/YOUR_USERNAME/flutter_basics_lab   (EDIT: use your real username)
+https://github.com/leeaspera-ship-it/flutter_basics_lab
 
 ## 2. Activity 2: last three build() called lines
 
